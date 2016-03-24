@@ -1,0 +1,1 @@
+This framework was developed as an artifact for a B.Sc. IT (Hons) Software Development thesis at the University of Malta. 
